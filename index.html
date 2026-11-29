@@ -10,6 +10,41 @@ body, table {
 .ai-assistance {
   color: #285943;
 }
+/* Expandable paper abstracts */
+details.abstract {
+  margin-top: 3px;
+}
+details.abstract > summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  color: #333333;
+  user-select: none;
+}
+details.abstract > summary::-webkit-details-marker {
+  display: none;
+}
+details.abstract > summary::before {
+  content: "\25B6\FE0E";
+  display: inline-block;
+  margin-right: 0.4em;
+  font-size: 0.75em;
+  transition: transform 0.15s ease;
+}
+details.abstract[open] > summary::before {
+  transform: rotate(90deg);
+}
+details.abstract > summary:hover {
+  text-decoration: underline;
+}
+details.abstract > div {
+  max-width: 46em;
+  margin: 6px 0 2px 0;
+  padding: 8px 12px;
+  line-height: 1.45;
+  background: #f7f7f7;
+  border-left: 3px solid #c8c8c8;
+}
 </style>
 </head>
 
@@ -79,6 +114,10 @@ Gary Hoppenworth,
 <a href="https://arxiv.org/abs/2611.05061" target="_blank">[arXiv]</a>
 &nbsp;&nbsp;<span class="ai-assistance">[Substantial AI assistance]</span>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>In this paper, we study single-source reachability and directed shortest paths in the streaming model, where edges of the input graph arrive as a <em>data stream</em>, and the space used by our algorithm is limited. Determining the pass complexity of these problems is a long-standing open question in streaming algorithms. In this paper we obtain new algorithms for these problems that require only <i>n</i><sup>1/3+<i>o</i>(1)</sup> passes. Our algorithms rely on a new tool we develop called <em>implicit hopsets</em>.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -97,6 +136,10 @@ Gary Hoppenworth,
 <a href="https://arxiv.org/abs/2611.07043" target="_blank">[arXiv]</a>
 &nbsp;&nbsp;<span class="ai-assistance">[Substantial AI assistance]</span>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>Adding shortcut edges to a directed graph can greatly reduce its diameter, which speeds up parallel algorithms for reachability. Existing lower bounds show that this technique has fundamental limits. However, in our STOC 2026 paper, we showed that all of these lower bounds break down if the shortcuts may also use new auxiliary vertices, called <em>Steiner vertices</em>. In this paper, we construct graphs on which any Steiner shortcut with a nearly linear number of edges still has polynomially large diameter. Our main tool is a flexible new framework based on <em>test functions</em>, which lets us control how pairs of long paths in our graph interact.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -122,6 +165,10 @@ Gary Hoppenworth,
 <a href="https://arxiv.org/abs/2609.22605" target="_blank">[arXiv]</a>
 &nbsp;&nbsp;<span class="ai-assistance">[Substantial AI assistance]</span>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>In the online directed Steiner network problem, requests to connect pairs of vertices arrive one at a time, and an algorithm must immediately buy edges of a directed graph to serve each request, without knowing which requests will come next. The offline version of this problem is hard to approximate under standard complexity assumptions, but this hardness says nothing about online algorithms, which may use unlimited computation. Does uncertainty about the future, on its own, rule out good online algorithms? We give the first proof that it does, by showing that any online algorithm must sometimes pay a superpolylogarithmic factor more than the best solution in hindsight. Our proof uses a new connection to coding theory, in which we hide future requests inside a secret low-degree polynomial, so that the requests seen so far reveal nothing about the requests to come.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -139,6 +186,10 @@ Gary Hoppenworth,
 <br>
 <span class="ai-assistance">[Substantial AI assistance]</span>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>Load balancing is the fundamental task of assigning clients to servers so that no server is overloaded. We give improved approximations for the load balancing problem in the streaming model. We obtain these results via a new analysis of <em>load-balancing sparsifiers</em>, which compress the input into a sparse graph that approximately preserves the optimal load assignment.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -166,6 +217,10 @@ Gary Hoppenworth,
 <br>
 <a href="https://arxiv.org/abs/2510.24954" target="_blank">[arXiv]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>In 1992, Thorup conjectured that one can add a nearly linear number of shortcut edges to any directed graph so that every reachable pair of vertices is connected by a path with very few edges. Hesse refuted this conjecture in 2003, and a long line of follow-up work has since strengthened his lower bound. In this paper, we observe that Hesse's construction, and all later lower bounds, break down if the shortcuts may also use new auxiliary vertices, called <em>Steiner vertices</em>. This observation reopens Thorup's question for Steiner shortcuts. We also show that efficient parallel algorithms for constructing Steiner shortcuts that approximately preserve distances or flows would lead to almost-optimal parallel algorithms for exact shortest paths and maximum flow.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -183,6 +238,10 @@ Gary Hoppenworth,
 <br>
 <a href="https://arxiv.org/abs/2507.17841" target="_blank">[arXiv]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>In the semi-streaming model, the edges of a massive <i>n</i>-vertex graph arrive one at a time in a stream, and an algorithm that can store only a few words per vertex may make several passes over this stream. Computing approximate shortest paths in undirected graphs is a long-standing open question in this model, and previous algorithms needed a large polylogarithmic number of passes. We give a simple algorithm that repeatedly samples sparse subgraphs of the input graph and computes shortest path trees of these subgraphs, using roughly log<sup>2</sup> <i>n</i> passes in total. We also prove that roughly log <i>n</i> passes are necessary, even if we only want a constant-factor approximation. Together, these results nearly settle the pass complexity of approximate shortest paths in the semi-streaming model.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -204,6 +263,10 @@ Gary Hoppenworth,
 <br>
 <a href="https://arxiv.org/abs/2510.02562" target="_blank">[arXiv]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>A fault-tolerant connectivity preserver compresses a network into a sparse subgraph that preserves the connectivity structure of the network, even after any <i>k</i> edges fail. For undirected graphs with <i>n</i> vertices, it has been known since the early 90s that preservers with roughly <i>kn</i> edges always exist, which is optimal. For directed graphs, where the goal is to preserve the strongly connected components (groups of vertices that can all reach each other), the best known preservers were polynomially larger, even when only two edges can fail. In this paper, we nearly close this gap, by constructing directed strong connectivity preservers whose size is optimal up to a logarithmic factor for any constant <i>k</i>.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -222,6 +285,10 @@ Gary Hoppenworth,
 <br>
 <a href="https://arxiv.org/abs/2504.11256" target="_blank">[arXiv]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>In undirected graphs, we can often simplify a problem by approximating the graph with a few trees. Directed graphs lack a comparable tool, and many distance problems are much harder on them. We propose directed acyclic graphs (DAGs) as the natural directed analog of trees. We show that any directed graph with <i>n</i> vertices can be covered by <i>O</i>(log <i>n</i>) DAGs with a near-linear number of additional edges, so that each distance in the graph is preserved up to a polylogarithmic factor in one of the DAGs. We also give a near-linear time algorithm for constructing these <em>DAG covers</em>.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -241,6 +308,10 @@ Gary Hoppenworth,
 <a href="https://arxiv.org/abs/2411.08151" target="_blank">[arXiv]</a>
 &nbsp;&nbsp;<a href="https://www.youtube.com/watch?v=pS0WzNtr3jQ" target="_blank">[video]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>Distance preservers are sparse subgraphs that preserve the distances between selected pairs of vertices, and hopsets are sets of extra edges that let shortest paths use fewer edges. In this paper, we prove several new upper and lower bounds for these objects in directed graphs. For example, we give a reduction showing that any improvement for undirected distance preservers would immediately lead to an improvement for directed distance preservers. We also show that in graphs with very large edge weights, approximate hopsets are no better than exact hopsets.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -260,6 +331,10 @@ Gary Hoppenworth,
 <br>
 [<a href="https://arxiv.org/abs/2404.18337" target="_blank">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>An additive spanner is a sparse subgraph that preserves all distances of a graph up to a small additive error. A central open question is to determine the smallest possible additive error for spanners with a linear number of edges, and the best known upper and lower bounds for this question are still far apart. In this paper, we prove a new lower bound for this question, using constructions whose building blocks (the "inner graphs") provably match the assumptions behind the best upper bounds. This construction completes the first two steps of a three-step research program, outlined in the paper, toward closing the gap between the upper and lower bounds.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -282,6 +357,10 @@ Gary Hoppenworth,
 <br>
 [<a href="https://arxiv.org/abs/2401.15781" target="_blank">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>Suppose we want to color the vertices of a graph <span style="color:#c62828">red</span> and <span style="color:#1565c0">blue</span> so that every shortest path contains roughly the same number of <span style="color:#c62828">red</span> and <span style="color:#1565c0">blue</span> vertices. How balanced can such a coloring be? We answer this question up to logarithmic factors, and as a consequence, we prove new lower bounds for differentially private algorithms that compute shortest path distances.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -296,6 +375,10 @@ Gary Hoppenworth <br>
 <br>
 [<a href="https://arxiv.org/abs/2310.17886" target="_blank">arXiv</a>] 
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>An additive emulator compresses a graph into a sparse weighted graph, possibly with edges that are not in the original graph, while increasing every distance by only a small additive amount. A recent line of work asks how small this additive error can be when the emulator has only a linear number of edges. We give a simple construction of linear-size emulators for <i>n</i>-vertex graphs with additive error <i>O</i>(<i>n</i><sup>0.191</sup>), improving the previous best bound of <i>O</i>(<i>n</i><sup>0.222</sup>). Our construction extends the path-buying framework, a classic technique for constructing spanners, to the setting of emulators.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -311,6 +394,10 @@ Gary Hoppenworth <br>
 <br>
 [<a href="https://arxiv.org/abs/2304.02193" target="_blank">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>A hopset is a small set of extra edges that we add to a graph so that its shortest paths use few edges. Hopsets speed up shortest path algorithms in the parallel, distributed, and streaming settings. For decades, the best known construction of exact hopsets has been a simple folklore algorithm that randomly samples vertices. Recent breakthroughs beat this folklore algorithm for approximate hopsets and for shortcut sets (the reachability analog of hopsets), raising the question of whether exact hopsets could be improved as well. In this paper, we show that the answer is no, by constructing <i>n</i>-vertex graphs where any linear-size exact hopset leaves some shortest paths with roughly &radic;<i>n</i> edges, which matches the folklore algorithm. Using similar ideas, we also prove better lower bounds for shortcut sets.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -329,6 +416,10 @@ Gary Hoppenworth <br>
 [<a href="https://arxiv.org/abs/2212.11944" target="_blank">arXiv</a>]
 &nbsp;&nbsp;<a href="https://www.youtube.com/watch?v=-0vDQpuiYG8" target="_blank">[video]</a>
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>A classic 1993 paper of [ADDJS'93] showed that the optimal bounds for graph spanners are tightly connected to the existence of dense graphs with large girth (i.e., with no short cycles). We introduce <em>bridge girth</em>, a new notion of girth for systems of paths, and we show that it plays a similar unifying role for many other problems in network design. In particular, bounds on bridge girth recover or improve state-of-the-art results for problems ranging from distance preservers and hopsets to flow-cut gaps for directed cut problems. We believe that bridge girth can lead to a more organized map of this research area, and we leave many open questions toward this goal.</div>
+</details>
 <br>
 </td>
 <td width=50%></td>
@@ -345,6 +436,10 @@ Gary Hoppenworth <br>
 <br>
 [<a href="https://arxiv.org/abs/2207.11832" target="_blank">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>Coppersmith and Elkin [CE'05] showed that we can compress any <i>n</i>-vertex graph into a subgraph with <i>O</i>(<i>n</i>) edges that exactly preserves the distances between up to &radic;<i>n</i> chosen pairs of vertices. They also showed that this is impossible for significantly more pairs, and they asked whether allowing a small additive error would help. In this paper, we show that even a small constant additive error does not help, which resolves a question that had been open for over fifteen years. We also prove a new lower bound for additive spanners with a linear number of edges. Both results come from an improved version of the <em>obstacle product</em> framework for building lower bound graphs, which can use more flexible "unlayered" graphs.</div>
+</details>
 <br>
  </td>
 <td width=50%></td>
@@ -362,6 +457,10 @@ Gary Hoppenworth <br>
 <br>
 [<a href="https://arxiv.org/abs/2008.11786" target="_blank">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>We proved simple new conditional lower bounds for subtree isomorphism under conjectures from circuit complexity.</div>
+</details>
 <br>
 
  </td>
@@ -377,6 +476,10 @@ Gary Hoppenworth <br>
 <br>
 [<a href="https://drops.dagstuhl.de/opus/volltexte/2020/12927/">arXiv</a>]
 <br>
+<details class="abstract">
+<summary>Abstract</summary>
+<div>We proved tight conditional lower bounds for several string algorithms problems that arise in bioinformatics.</div>
+</details>
 <br>
 <br>
 <br>
